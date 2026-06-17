@@ -1,0 +1,496 @@
+PROJECT NAME: AI LifeOS
+
+PROJECT TYPE:
+Full-Stack AI-Powered Digital Life Assistant Web Application
+
+MISSION:
+Build a modern, production-quality AI Digital Life Assistant called AI LifeOS. The application should look as professional as a startup worth millions of dollars. The design should be inspired by premium SaaS platforms, modern AI products, and healthcare-grade user interfaces similar in quality to CyberBiz Clinic, Notion, Linear, OpenAI, and modern enterprise dashboards.
+
+TECH STACK:
+
+Frontend:
+
+- React
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- React Router
+
+Backend:
+
+- Node.js
+- Express.js
+
+Database:
+
+- PostgreSQL
+
+Authentication:
+
+- JWT Authentication
+- Google Login
+- Email Registration
+
+AI:
+
+- Google Gemini API
+- Gemini API Key stored securely in environment variables
+
+Deployment:
+
+- Replit
+
+GENERAL DESIGN REQUIREMENTS:
+
+Create a premium modern interface.
+
+Color Scheme:
+
+- Deep Navy
+- White
+- Light Gray
+- Electric Blue Accent
+
+Requirements:
+
+- Smooth animations
+- Responsive mobile design
+- Professional typography
+- Modern cards
+- Gradient hero sections
+- Dashboard widgets
+- Glassmorphism effects
+- Dark Mode
+- Light Mode
+
+ALL PAGES MUST INCLUDE:
+
+- Navbar
+- Footer
+- Responsive Layout
+- Professional Illustrations
+- High-quality royalty-free images
+- SEO-friendly structure
+
+==========================================================
+PAGE 1 — LANDING PAGE
+
+Create a stunning landing page.
+
+Sections:
+
+Hero Section:
+Headline:
+"Your Entire Life Managed by AI"
+
+Subheadline:
+AI LifeOS helps you organize tasks, finances, health, schedules, learning, and communication from a single intelligent platform.
+
+Buttons:
+
+- Get Started
+- Watch Demo
+
+Hero Illustration:
+Display futuristic AI assistant image.
+
+Features Section:
+Show cards:
+
+- Smart AI Assistant
+- Personal Finance Manager
+- Health Tracker
+- Learning Coach
+- Task Management
+- Email Intelligence
+
+How It Works Section:
+Step 1:
+Connect your digital life
+
+Step 2:
+AI learns your preferences
+
+Step 3:
+Receive personalized recommendations
+
+Testimonials Section
+
+Pricing Section
+
+FAQ Section
+
+Professional Footer
+
+==========================================================
+PAGE 2 — AUTHENTICATION
+
+Features:
+
+Login Page
+
+Register Page
+
+Forgot Password
+
+Google Login
+
+Email Verification
+
+Remember Me
+
+Password Strength Meter
+
+Modern UI
+
+==========================================================
+PAGE 3 — USER DASHBOARD
+
+After login, redirect to dashboard.
+
+Dashboard widgets:
+
+Welcome Card
+
+Today's Tasks
+
+Upcoming Meetings
+
+AI Recommendations
+
+Health Summary
+
+Financial Summary
+
+Productivity Score
+
+Quick Actions
+
+Charts:
+
+- Productivity Chart
+- Task Completion Chart
+- Spending Chart
+
+Notifications Panel
+
+Recent Activities
+
+==========================================================
+PAGE 4 — AI ASSISTANT
+
+This is the core system.
+
+Integrate Gemini AI.
+
+Features:
+
+Chat Interface
+
+Conversation History
+
+Typing Indicator
+
+Suggested Prompts
+
+Voice Input Button
+
+Voice Output Button
+
+Example Commands:
+
+"Summarize my day"
+
+"Create a study plan"
+
+"Help me manage my budget"
+
+"Schedule my tasks"
+
+"Write an email"
+
+Store conversations in database.
+
+==========================================================
+PAGE 5 — SMART TASK MANAGER
+
+Features:
+
+Create Tasks
+
+Edit Tasks
+
+Delete Tasks
+
+Task Priorities
+
+Categories
+
+Calendar View
+
+Kanban Board
+
+AI Task Suggestions
+
+Deadline Notifications
+
+Progress Tracking
+
+Completion Analytics
+
+==========================================================
+PAGE 6 — CALENDAR & SCHEDULER
+
+Features:
+
+Monthly Calendar
+
+Weekly Calendar
+
+Daily Planner
+
+Meeting Scheduler
+
+Reminder System
+
+Recurring Events
+
+AI Schedule Optimization
+
+Time Blocking
+
+==========================================================
+PAGE 7 — PERSONAL FINANCE MANAGER
+
+Features:
+
+Income Tracking
+
+Expense Tracking
+
+Budget Planning
+
+Savings Goals
+
+Financial Dashboard
+
+Expense Categories
+
+Financial Charts
+
+AI Financial Advisor
+
+Gemini analyzes spending and provides recommendations.
+
+Example:
+"You spent 30% more on transportation this month."
+
+==========================================================
+PAGE 8 — HEALTH & WELLNESS
+
+Features:
+
+Daily Water Tracking
+
+Sleep Tracking
+
+Mood Tracking
+
+Exercise Tracking
+
+Health Statistics
+
+Goal Tracking
+
+AI Health Suggestions
+
+Health Dashboard
+
+Disclaimer:
+Not a medical diagnosis tool.
+
+==========================================================
+PAGE 9 — LEARNING ASSISTANT
+
+Features:
+
+Study Planner
+
+Course Tracking
+
+Notes Management
+
+Quiz Generator
+
+AI Tutor using Gemini
+
+Learning Analytics
+
+Progress Reports
+
+Study Reminders
+
+==========================================================
+PAGE 10 — EMAIL ASSISTANT
+
+Features:
+
+Draft Emails
+
+Summarize Emails
+
+Generate Professional Responses
+
+Categorize Emails
+
+AI Email Suggestions
+
+Templates:
+
+- Business
+- Academic
+- Personal
+
+==========================================================
+PAGE 11 — PROFILE SETTINGS
+
+Features:
+
+Profile Photo Upload
+
+Personal Information
+
+Theme Settings
+
+Notification Settings
+
+Privacy Settings
+
+Security Settings
+
+API Integrations
+
+Account Deletion
+
+==========================================================
+ADMIN PANEL
+
+Admin Dashboard
+
+Manage Users
+
+View Statistics
+
+View AI Usage
+
+Manage Announcements
+
+System Health
+
+Analytics
+
+==========================================================
+DATABASE TABLES
+
+Users
+
+Tasks
+
+Events
+
+Conversations
+
+Messages
+
+Expenses
+
+Budgets
+
+HealthRecords
+
+LearningRecords
+
+Notifications
+
+Settings
+
+==========================================================
+AI FEATURES
+
+Gemini should:
+
+- Generate schedules
+- Generate study plans
+- Create budgets
+- Summarize notes
+- Answer questions
+- Analyze productivity
+- Recommend improvements
+- Generate emails
+
+==========================================================
+SECURITY
+
+Password Hashing
+
+JWT
+
+Input Validation
+
+XSS Protection
+
+CSRF Protection
+
+Rate Limiting
+
+Secure Environment Variables
+
+==========================================================
+EXTRA FEATURES
+
+Dark Mode
+
+Notifications
+
+Progress Analytics
+
+Gamification
+
+Achievement Badges
+
+User Streaks
+
+Activity Feed
+
+Search Functionality
+
+Global Search
+
+Mobile Responsive Design
+
+Loading Skeletons
+
+Error Boundaries
+
+Professional Empty States
+
+==========================================================
+FINAL REQUIREMENTS
+
+Generate complete frontend and backend code.
+
+Generate database schema.
+
+Generate API endpoints.
+
+Generate reusable components.
+
+Generate modern UI.
+
+Generate professional documentation.
+
+Generate seed data.
+
+Ensure application is fully functional on Replit.
+
+The final result should look like a premium startup SaaS platform capable of being presented as a Software Engineering final project and earning top marks.

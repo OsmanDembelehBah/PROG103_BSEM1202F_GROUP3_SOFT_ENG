@@ -1,0 +1,226 @@
+ADDITIONAL REQUIREMENTS FOR AI LIFEOS
+
+==================================================
+BRAND IDENTITY
+
+Brand Name:
+AI LifeOS
+
+Slogan:
+"One AI. One Dashboard. Your Entire Life."
+
+Vision:
+To become the world's most intelligent personal operating system that helps people organize, improve, and optimize every aspect of their daily lives.
+
+Mission:
+To empower students, professionals, entrepreneurs, and families with AI-driven tools that simplify decision-making, improve productivity, and create a better quality of life.
+
+==================================================
+ABOUT US PAGE
+
+Create a premium About Us page that feels like a real technology startup.
+
+Hero Section:
+Large professional banner.
+
+Headline:
+"Building the Future of Personal Intelligence"
+
+Subheadline:
+AI LifeOS was created to help people manage their lives more efficiently through the power of artificial intelligence.
+
+Founder Section:
+
+IMPORTANT:
+
+Create a Founder Spotlight section.
+
+Place a large circular founder image placeholder.
+
+Use a temporary placeholder image.
+
+Label:
+
+Founder & CEO
+
+Name:
+Alhaji Osman Bah
+
+Bio:
+
+"Alhaji Osman Bah is a technology enthusiast and aspiring software engineer passionate about artificial intelligence, digital transformation, and innovative solutions that improve lives. AI LifeOS was conceived as a vision to create a single intelligent platform capable of helping individuals manage productivity, learning, finances, health, and daily decision-making."
+
+Include:
+
+- Founder photo section
+- LinkedIn icon placeholder
+- Email icon placeholder
+- Personal website placeholder
+
+Professional card design.
+
+==================================================
+OUR STORY SECTION
+
+Headline:
+How AI LifeOS Began
+
+Content:
+
+The project started from a simple question:
+
+"Why do people need dozens of separate apps to manage their lives?"
+
+AI LifeOS was designed as a unified intelligent operating system that combines productivity, learning, finance, health tracking, planning, and AI assistance into a single experience.
+
+==================================================
+CORE VALUES
+
+Display modern animated cards.
+
+Value 1:
+Innovation
+
+Value 2:
+Privacy
+
+Value 3:
+Simplicity
+
+Value 4:
+Reliability
+
+Value 5:
+Accessibility
+
+Value 6:
+Human-Centered AI
+
+==================================================
+TEAM SECTION
+
+Create modern team cards.
+
+Founder & CEO
+Alhaji Osman Bah
+
+Lead AI Assistant
+AI LifeOS Intelligence Engine
+
+Software Engineering Team
+Future Expansion
+
+Design Team
+Future Expansion
+
+Use elegant placeholders.
+
+==================================================
+WHY CHOOSE AI LIFEOS
+
+Display premium cards.
+
+Reasons:
+
+- One platform for everything
+- AI-powered automation
+- Intelligent recommendations
+- Secure personal data
+- Modern productivity tools
+- Cross-device accessibility
+
+==================================================
+FUTURE ROADMAP
+
+Create a professional roadmap timeline.
+
+Phase 1:
+AI Assistant
+
+Phase 2:
+Smart Finance
+
+Phase 3:
+Health Intelligence
+
+Phase 4:
+Learning Intelligence
+
+Phase 5:
+Global AI Ecosystem
+
+Phase 6:
+AI LifeOS Mobile App
+
+==================================================
+FOUNDER QUOTE
+
+Large featured quote section.
+
+Quote:
+
+"The future belongs to those who build solutions that improve everyday life. AI LifeOS is my vision of an intelligent companion that helps people become more productive, informed, and empowered."
+
+— Alhaji Osman Bah
+
+==================================================
+CONTACT PAGE
+
+Create a dedicated Contact page.
+
+Sections:
+
+Contact Form
+
+Full Name
+
+Email
+
+Subject
+
+Message
+
+Submit Button
+
+Map Placeholder
+
+Business Contact Card
+
+Support Contact Card
+
+Social Media Icons
+
+Professional Footer
+
+==================================================
+ADVANCED VISUAL DESIGN
+
+Use:
+
+- Smooth animations
+- Glassmorphism cards
+- Hover effects
+- Modern illustrations
+- Gradient backgrounds
+- Animated statistics
+- Premium typography
+- Professional spacing
+
+Add animated counters:
+
+10,000+ Tasks Managed
+
+1,000+ AI Conversations
+
+99.9% Reliability Goal
+
+24/7 AI Availability
+
+==================================================
+FINAL PRESENTATION GOAL
+
+The website should feel like a venture-backed technology startup rather than a student project.
+
+Every page should be presentation-ready for lecturers, investors, competitions, and technology showcases.
+
+The UI quality should be comparable to modern SaaS companies and professional AI platforms.
