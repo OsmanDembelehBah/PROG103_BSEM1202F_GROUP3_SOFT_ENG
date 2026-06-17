@@ -1,0 +1,11 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M100 20L186.603 70V170L100 220L13.3975 170V70L100 20Z" fill="url(#paint0_linear)" fill-opacity="0.1" stroke="#3B82F6" stroke-width="4"/>
+  <path d="M100 35L173.613 77.5V162.5L100 205L26.3867 162.5V77.5L100 35Z" stroke="#6366F1" stroke-width="2" stroke-dasharray="8 8"/>
+  <text x="100" y="140" font-family="Inter, sans-serif" font-size="80" font-weight="bold" fill="#3B82F6" text-anchor="middle">AL</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="100" y1="20" x2="100" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>
