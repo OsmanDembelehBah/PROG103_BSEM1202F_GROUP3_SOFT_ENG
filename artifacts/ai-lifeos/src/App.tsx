@@ -66,7 +66,7 @@ function HomeRedirect() {
   );
 }
 
-function ProtectedRoute({ component: Component }: { component: () => JSX.Element }) {
+function ProtectedRoute({ component: Component }: { component: () => React.ReactElement }) {
   return (
     <>
       <Show when="signed-in"><Component /></Show>
