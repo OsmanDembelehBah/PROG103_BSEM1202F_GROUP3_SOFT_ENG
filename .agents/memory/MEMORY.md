@@ -1,0 +1,2 @@
+- [Gemini lib startup crash](gemini-lib-startup.md) — image/client.ts throws at load if AI_INTEGRATIONS_GEMINI_BASE_URL absent; use GEMINI_API_KEY fallback pattern like main client.ts
+- [API server google/genai external](api-server-google-genai.md) — esbuild externalizes @google/* so @google/genai must be a direct api-server dependency, not just a gemini lib dep.
