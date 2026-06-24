@@ -160,14 +160,7 @@ An advanced generative email environment that automates professional text compos
 |                                PERSISTENCE & DATA STORAGE                             |
 |                    SQLite Storage Driver | Environment Secret Matrices                |
 +---------------------------------------------------------------------------------------+
-<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/8dfd2ed5-0d00-4e75-ac18-16e3d3c6b0bc" />
-<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/cd2b89fd-98ec-4d9e-ab91-12851cf79cd1" />
-<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/962f4dab-8d1d-4ab8-a4d9-10376ec80d42" />
-<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/f8d7a581-a6ed-402e-8326-5f667be1cf13" />
-<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/57b32ea9-220e-4ffd-a9e4-0550c7ea99c9" />
-<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/aa5303be-f613-4e98-b16e-36876f86d555" />
-<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/9c395734-b922-4c1e-8073-6866950ca373" />
-<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/2fd99bd2-8d84-41b2-8d4f-3c2ca88cd967" />
+
 
 
 
